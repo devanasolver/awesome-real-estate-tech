@@ -35,6 +35,7 @@ Tenants, leases and rent.
 
 - [frappe/erpnext](https://github.com/frappe/erpnext) ![stars](https://img.shields.io/github/stars/frappe/erpnext?style=flat&label=%E2%98%85) - Open-source ERP, with property and lease features through apps. _(GPL-3.0)_
 - [odoo/odoo](https://github.com/odoo/odoo) ![stars](https://img.shields.io/github/stars/odoo/odoo?style=flat&label=%E2%98%85) - Open-source business apps, with real estate and rental modules. _(check repo)_
+- [Sokage-AI/owner-statement-agent](https://github.com/Sokage-AI/owner-statement-agent) ![stars](https://img.shields.io/github/stars/Sokage-AI/owner-statement-agent?style=flat&label=%E2%98%85) - Agent Skill for Claude or ChatGPT that drafts a plain-language owner update from a property management month-end export and is instructed to stop when the totals do not tie out. Needs no paid keys beyond the user's own Claude or ChatGPT plan (by the author). _(MIT)_
 
 ## Property data and scrapers
 
