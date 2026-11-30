@@ -222,5 +222,13 @@
     "license": "NOASSERTION",
     "verified": "2026-10-18",
     "last_commit": "2026-10-17"
+  },
+  {
+    "repo": "Sokage-AI/owner-statement-agent",
+    "category": "pm",
+    "description": "Agent Skill for Claude or ChatGPT that drafts a plain-language owner update from a property management month-end export and is instructed to stop when the totals do not tie out. Needs no paid keys beyond the user's own Claude or ChatGPT plan (by the author).",
+    "license": "MIT",
+    "verified": "2026-11-30",
+    "last_commit": "2026-11-25"
   }
 ]
